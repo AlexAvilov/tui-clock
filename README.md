@@ -2,6 +2,12 @@
 
 A large, colorful terminal clock that fills most of your terminal using pure Go and ANSI escape sequences.
 
+## Screenshot
+
+![TUI Clock Screenshot](images/screenshot.png)
+
+*The clock dynamically scales to fit your terminal size with beautiful gradient colors.*
+
 ## Features
 
 - 🎨 **Colorful Display**: Beautiful gradient colors for each row
